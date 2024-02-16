@@ -5,9 +5,23 @@ Welcome to the connect-your-tribe-squad-page wiki!
 
 ## analyseren
 
+### Exact en ambigue 
+
+
+
 ### Week 1 maandag 
 
+Vandaag hebben we kennisgemaakt met onze nieuwe groepje voor de aankomende project. We hebben een projectboard aangemaakt waarin we alle taken voor de aankomende week hebben staan. Om elkaar een beetje beter te leren kennen, hebben we een Miro board aangemaakt met een teamcanvas, die staat hieronder
+
 <img width="987" alt="Scherm­afbeelding 2024-02-16 om 09 48 30" src="https://github.com/BibekMA/connect-your-tribe-squad-page/assets/144009662/4460f98f-fe5b-40ca-b568-21c546104b78">
+
+{Week 1 woensdag}
+
+We hebben wat nieuwe dingen geleerd over exacte en ambigue filteren en sorteren 
+
+Dit zijn voorbeelden van exact: alfabetisch, chronologisch, geografisch en numeriek 
+
+Zit zijn voorbeelden van ambigue: onderwerp, taak, doelgroep en metafoor
 
 ### Week 1 vrijdag
 
