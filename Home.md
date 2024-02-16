@@ -15,8 +15,6 @@ Ik heb vandaag samen met Sammie gekeken naar een aantal filter/sorteer ideeën. 
 
 #### Inspiratie
 
-<img width="987" alt="Scherm­afbeelding 2024-02-16 om 09 48 30" src="https://github.com/BibekMA/connect-your-tribe-squad-page/assets/144009662/dba35c68-2751-4c32-9ee3-96994e0570d7">
-
 <img width="771" alt="Scherm­afbeelding 2024-02-16 om 10 28 10" src="https://github.com/BibekMA/connect-your-tribe-squad-page/assets/144009662/20d62321-5fbb-4911-87b9-af287eb742d9">
 
 <img width="752" alt="Scherm­afbeelding 2024-02-16 om 10 28 03" src="https://github.com/BibekMA/connect-your-tribe-squad-page/assets/144009662/a4cbfa33-cf37-4b1a-8b5a-1219390e57d3">
